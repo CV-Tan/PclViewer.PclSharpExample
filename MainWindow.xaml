@@ -1,0 +1,65 @@
+<Window x:Class="PclViewer.PclSharpExample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PclViewer.PclSharpExample"
+        Title="PclViewer PclSharp Example"
+        Width="1400"
+        Height="900"
+        Background="#111418">
+  <Grid Margin="16">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <DockPanel LastChildFill="False"
+               Margin="0,0,0,12">
+      <Button Width="120"
+              Height="32"
+              Margin="0,0,12,0"
+              Click="LoadExample_Click"
+              Content="Load PCD" />
+      <Button Width="110"
+              Height="32"
+              Margin="0,0,12,0"
+              Click="ClearClouds_Click"
+              Content="Clear Clouds" />
+      <Button Width="120"
+              Height="32"
+              Margin="0,0,12,0"
+              Click="ResetCamera_Click"
+              Content="Reset Camera" />
+      <CheckBox x:Name="OrientationWidgetToggle"
+                VerticalAlignment="Center"
+                Margin="0,0,16,0"
+                IsChecked="True"
+                Checked="OrientationWidgetToggle_OnChanged"
+                Unchecked="OrientationWidgetToggle_OnChanged"
+                Content="Orientation Widget"
+                Foreground="#D5DCE3" />
+      <!--
+                 Foreground="#C8D0D8"
+                 FontSize="14"
+                 Text="示例会创建多个 cloudId，分别上传不同点云并测试 clear / add / reset。" />
+      -->
+      <!--
+                 Foreground="#C8D0D8"
+                 FontSize="14"
+                 Text="使用 PclSharp 读取 PCD，并演示 strided 点云上传、颜色映射和基础交互。" />
+      -->
+      <TextBlock VerticalAlignment="Center"
+                 Foreground="#C8D0D8"
+                 FontSize="14"
+                 Text="Loads a PCD file with PclSharp and uploads it to the native viewer with strided point data." />
+    </DockPanel>
+
+    <Border Grid.Row="1"
+            CornerRadius="10"
+            BorderBrush="#2B313A"
+            BorderThickness="1"
+            Background="#0B0E11"
+            SnapsToDevicePixels="True">
+      <local:PclSharpViewport x:Name="Viewport" />
+    </Border>
+  </Grid>
+</Window>

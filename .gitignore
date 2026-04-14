@@ -1,0 +1,17 @@
+build
+.vscode
+install
+test
+
+# 忽略所有 obj 和 bin 目录（任意层级）
+**/obj/
+**/bin/
+
+# 忽略 Visual Studio 临时文件夹
+**/.vs/
+
+# 忽略其他临时文件
+*.tmp
+*.cache
+*.user
+*.suo

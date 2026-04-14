@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>PclViewer.PclSharpExample</AssemblyName>
+    <RootNamespace>PclViewer.PclSharpExample</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="PclViewer.WpfControl" Version="1.0.0" />
+    <PackageReference Include="T_PclSharp1.12.1_winx64" Version="0.0.7" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<Content Include="rabbit.pcd">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+</Project>
