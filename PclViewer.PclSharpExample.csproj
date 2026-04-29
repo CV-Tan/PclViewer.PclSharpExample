@@ -11,7 +11,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="PclViewer.WpfControl" Version="1.0.1" />
+    <PackageReference Include="PclViewer.WpfControl" Version="1.0.2" />
     <PackageReference Include="T_PclSharp1.12.1_winx64" Version="0.1.0" />
   </ItemGroup>
 
@@ -19,5 +19,17 @@
 		<Content Include="rabbit.pcd">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Reference Include="halcondotnet">
+	    <HintPath>halcondotnet.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="halcon.ply">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
 	</ItemGroup>
 </Project>

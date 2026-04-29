@@ -17,40 +17,40 @@
       <Button Width="120"
               Height="32"
               Margin="0,0,12,0"
-              Click="LoadExample_Click"
-              Content="Load PCD" />
-      <Button Width="110"
+              Click="LoadHalconMono_Click"
+              Content="Halcon - 单色" />
+      <Button Width="130"
               Height="32"
               Margin="0,0,12,0"
-              Click="ClearClouds_Click"
-              Content="Clear Clouds" />
+              Click="LoadHalconHeightColor_Click"
+              Content="Halcon - 按高度着色" />
       <Button Width="120"
               Height="32"
               Margin="0,0,12,0"
+              Click="LoadPcdDemo_Click"
+              Content="PCD 点云演示" />
+      <Button Width="100"
+              Height="32"
+              Margin="0,0,12,0"
+              Click="ClearClouds_Click"
+              Content="清除点云" />
+      <Button Width="100"
+              Height="32"
+              Margin="0,0,12,0"
               Click="ResetCamera_Click"
-              Content="Reset Camera" />
+              Content="重置相机" />
       <CheckBox x:Name="OrientationWidgetToggle"
                 VerticalAlignment="Center"
                 Margin="0,0,16,0"
                 IsChecked="True"
                 Checked="OrientationWidgetToggle_OnChanged"
                 Unchecked="OrientationWidgetToggle_OnChanged"
-                Content="Orientation Widget"
+                Content="显示坐标轴"
                 Foreground="#D5DCE3" />
-      <!--
-                 Foreground="#C8D0D8"
-                 FontSize="14"
-                 Text="示例会创建多个 cloudId，分别上传不同点云并测试 clear / add / reset。" />
-      -->
-      <!--
-                 Foreground="#C8D0D8"
-                 FontSize="14"
-                 Text="使用 PclSharp 读取 PCD，并演示 strided 点云上传、颜色映射和基础交互。" />
-      -->
       <TextBlock VerticalAlignment="Center"
                  Foreground="#C8D0D8"
-                 FontSize="14"
-                 Text="Loads a PCD file with PclSharp and uploads it to the native viewer with strided point data." />
+                 FontSize="13"
+                 Text="支持 Halcon PLY 和 PclSharp PCD 点云加载演示" />
     </DockPanel>
 
     <Border Grid.Row="1"
